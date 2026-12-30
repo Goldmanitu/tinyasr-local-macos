@@ -1,0 +1,15 @@
+build/
+engine/.build/
+.DS_Store
+resources/
+
+*.app/
+*.dmg
+*.tar.gz
+*.zip
+*.log
+.env
+.env.*
+.DS_Store
+*.pem
+*.key
